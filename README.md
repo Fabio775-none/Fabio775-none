@@ -1,7 +1,7 @@
 
 # Sobre mim
 
-Programo por hobby, tenho foco em criar mods engenharia reversa de games antigos, desenvolvimento de software desktop, web e protótipos de jogos 2D/3D.
+Desenvolvedor independente e entusiasta de tecnologia, com foco em engenharia reversa de jogos clássicos, modding, desenvolvimento desktop e web e prototipagem de jogos 2D/3D.
 
 **Tecnologias:**
 
