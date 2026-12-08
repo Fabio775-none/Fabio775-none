@@ -1,12 +1,8 @@
 
 # Sobre mim
 
-## Sobre mim
-
 Desenvolvedor de software independente, com foco em desenvolvimento desktop e web, engenharia reversa, automação e criação de ferramentas especializadas.
-
 Experiência prática com diferentes linguagens de programação, manipulação de dados binários, sistemas legados e prototipagem de jogos 2D/3D.
-
 Interesse em pesquisa tecnológica, resolução de problemas complexos e desenvolvimento de soluções reutilizáveis.
 
 *Pesquisa, engenharia de software e desenvolvimento independente.*
