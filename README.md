@@ -6,6 +6,7 @@ Experiência prática com diferentes linguagens de programação, manipulação 
 Interesse em pesquisa tecnológica, resolução de problemas complexos e desenvolvimento de soluções reutilizáveis.
 
 *Pesquisa, engenharia de software e desenvolvimento independente.*
+
 **Tecnologias:**
 
 <p>
